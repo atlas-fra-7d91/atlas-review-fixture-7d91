@@ -4,7 +4,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 class Service:
     def quote(self):
-        return {"total": 7}
+        return {"updated": 7}
 
 class Handler(SimpleHTTPRequestHandler):
     def dispatch(self, service):
